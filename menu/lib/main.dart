@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'foodmenu.dart';
+import 'foodMenu.dart';
 
 void main() {
   runApp(const MyApp());
@@ -33,28 +33,28 @@ class MyHomePage extends StatefulWidget {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-  List<foodmenu> menu = [
-    foodmenu('ผัดกะเพราไก่', '69'),
-    foodmenu('ผัดกะเพราเนื้อ', '89'),
-    foodmenu('ผัดกะเพราทะเล', '99'),
-    foodmenu('ก๋วยเตี๋ยวเนื้อน้ำตก', '79'),
-    foodmenu('ก๋วยเตี๋ยวไก่ฉีก', '59'),
-    foodmenu('ผัดไทยกุ้งสด', '89'),
-    foodmenu('ซูชิแซลมอน', '49'),
-    foodmenu('สลัดอกไก่ย่าง', '119'),
-    foodmenu('ข้าวผัดกุ้ง', '79'),
-    foodmenu('ข้าวผัดไก่', '69'),
-    foodmenu('ต้มยำกุ้งน้ำข้น', '129'),
-    foodmenu('แกงเขียวหวานไก่', '79'),
-    foodmenu('ข้าวซอยไก่', '89'),
-    foodmenu('ไก่ทอดหาดใหญ่', '75'),
-    foodmenu('ปลาทอดกระเทียม', '99'),
-    foodmenu('สุกี้น้ำทะเล', '89'),
-    foodmenu('ผัดซีอิ๊วไก่', '69'),
-    foodmenu('ราดหน้าทะเล', '89'),
-    foodmenu('ยำวุ้นเส้นทะเล', '99'),
-    foodmenu('ข้าวมันไก่ต้ม', '60'),
-    foodmenu('สเต๊กปลาดอลลี่', '139'),
+  List<foodMenu> menu = [
+    foodMenu('ผัดกะเพราไก่', '69'),
+    foodMenu('ผัดกะเพราเนื้อ', '89'),
+    foodMenu('ผัดกะเพราทะเล', '99'),
+    foodMenu('ก๋วยเตี๋ยวเนื้อน้ำตก', '79'),
+    foodMenu('ก๋วยเตี๋ยวไก่ฉีก', '59'),
+    foodMenu('ผัดไทยกุ้งสด', '89'),
+    foodMenu('ซูชิแซลมอน', '49'),
+    foodMenu('สลัดอกไก่ย่าง', '119'),
+    foodMenu('ข้าวผัดกุ้ง', '79'),
+    foodMenu('ข้าวผัดไก่', '69'),
+    foodMenu('ต้มยำกุ้งน้ำข้น', '129'),
+    foodMenu('แกงเขียวหวานไก่', '79'),
+    foodMenu('ข้าวซอยไก่', '89'),
+    foodMenu('ไก่ทอดหาดใหญ่', '75'),
+    foodMenu('ปลาทอดกระเทียม', '99'),
+    foodMenu('สุกี้น้ำทะเล', '89'),
+    foodMenu('ผัดซีอิ๊วไก่', '69'),
+    foodMenu('ราดหน้าทะเล', '89'),
+    foodMenu('ยำวุ้นเส้นทะเล', '99'),
+    foodMenu('ข้าวมันไก่ต้ม', '60'),
+    foodMenu('สเต๊กปลาดอลลี่', '139'),
   ];
 
   @override
@@ -82,7 +82,7 @@ class _MyHomePageState extends State<MyHomePage> {
             child: ListView.builder(
               itemCount: menu.length,
               itemBuilder: (BuildContext context, int index){
-                foodmenu food = menu[index];
+                foodMenu food = menu[index];
                 return ListTile(
                   leading: const Icon(Icons.fastfood),
                   title: Text(
